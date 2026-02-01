@@ -1,0 +1,5 @@
+eclipse.project.name = appName + '-shared'
+
+dependencies {
+  api "com.esotericsoftware:kryo:5.5.0"
+}
